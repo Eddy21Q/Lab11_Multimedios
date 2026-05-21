@@ -74,8 +74,8 @@ class UserDashboard extends HTMLElement {
     const $badge = this.shadowRoot.querySelector("warning-badge");
     const { name } = event.detail;
 
-    $badge.message = `Hola ${name}, sesion renovada`;
-    $badge.toggleAttribute("pulsing");
+    $badge.message = `Hola ${name}, sesion activa`;
+    $badge.removeAttribute("pulsing");
   };
 }
 
